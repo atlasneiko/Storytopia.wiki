@@ -1,11 +1,119 @@
-# Medium
-## 1. Hosting on Heroku
-## 2. New account creation, login, and guest/demo login
-## 3. Stories
-* should have: id, user_id, title, body, date, claps, comments
-## 4. Commenting on stories
-## 5. Follows and feed
-## 6. Likes
-## 7. Production README
-## Bonus: Topics/categories
-## Bonus: Bookmarks
+<h1>Medium</h1>
+
+<ol>
+	<li>Hosting on Heroku</li>
+	<li>New account creation, login, and guest/demo login</li>
+	<li>
+		Stories
+		<ul>
+			<li>
+				should have:
+				<ul>
+					<li>id</li>
+					<li>user_id</li>
+					<li>title</li>
+					<li>subtitle</li>
+					<li>body</li>
+					<li>date</li>
+					<li>claps</li>
+					<li>comments</li>
+				</ul>
+			</li>
+			<li>
+				While posting, should be able to:
+				<ol>
+					<li>upload image</li>
+					<li>search image from database</li>
+					<li>add video via video link</li>
+					<li>add embed contents</li>
+					<li>add separator line</li>
+					<li>auto save as draft</li>
+					<li>publish</li>
+				</ol>
+			</li>
+			<li>
+				While reading, should have functions:
+				<ul>
+					<li>Dismiss this story</li>
+					<li>Mute this author</li>
+					<li>Mute this publication</li>
+					<li>Report this story</li>
+				</ul>
+			</li>
+		</ul>
+	</li>
+	<li>
+		Commenting on stories
+		<ul>
+			<li>
+				Should have:
+				<ul>
+					<li>author_id</li>
+					<li>body</li>
+					<li>date</li>
+					<li>claps</li>
+					<li>comment</li>
+				</ul>
+			</li>
+		</ul>
+	</li>
+	<li>
+		Follows and feed
+		<ul>
+			<li>
+				Relationship between author and followers:
+				<ul>
+					<li>each author should have many followers</li>
+					<li>each user should also be able to follow many authors</li>
+				</ul>
+			</li>
+			<li>
+				Feed should:
+				<ul>
+					<li>be rendered on the entry page</li>
+					<li>get a collection of stories from followed authors</li>
+					<li>
+						should also render stories based on:
+						<ul>
+							<li>reading history</li>
+							<li>topics followed</li>
+						</ul>
+					</li>
+					<li>
+						Each story on the feed should render:
+						<ul>
+							<li>author logo</li>
+							<li>author</li>
+							<li>topic</li>
+							<li>title</li>
+							<li>date</li>
+							<li>read time</li>
+						</ul>
+					</li>
+					<li>
+						Each feed should have the drop down functions:
+						<ul>
+							<li>note: turn it into reusable component.</li>
+							<li></li>
+							<li>Dismiss this story</li>
+							<li>Mute this author</li>
+							<li>Mute this publication</li>
+							<li>Report this story</li>
+						</ul>
+					</li>
+				</ul>
+			</li>
+		</ul>
+	</li>
+	<li>
+		Likes should:
+		<ul>
+			<li>belongs to one story, each story should have many likes</li>
+			<li>has one liker</li>
+			<li>Each author should have many likers based through each stories</li>
+		</ul>
+	</li>
+	<li>Production README</li>
+	<li>Bonus: Topics/categories</li>
+	<li>Bonus: Bookmarks</li>
+</ol>
