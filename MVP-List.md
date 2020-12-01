@@ -103,7 +103,6 @@
 						Each feed should have the drop down functions:
 						<ul>
 							<li>note: turn it into reusable component.</li>
-							<li></li>
 							<li>Dismiss this story</li>
 							<li>Mute this author</li>
 							<li>Mute this publication</li>
