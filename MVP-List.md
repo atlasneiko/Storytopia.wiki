@@ -32,6 +32,15 @@
 				</ol>
 			</li>
 			<li>
+				After post, story should be able to be:
+				<ul>
+					<li>edited</li>
+					<li>deleted</li>
+					<li>read</li>
+					<li>part of the potential feed</li>
+				</ul>
+			</li>
+			<li>
 				While reading, should have functions:
 				<ul>
 					<li>Dismiss this story</li>
