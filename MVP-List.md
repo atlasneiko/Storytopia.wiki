@@ -3,6 +3,7 @@
 <ol>
 	<li>Hosting on Heroku</li>
 	<li>New account creation, login, and guest/demo login</li>
+	<li>Should have a demo user function</li>
 	<li>
 		Stories (2 days)
 		<ul>
