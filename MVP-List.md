@@ -62,6 +62,7 @@
 					<li>body</li>
 					<li>date</li>
 					<li>claps</li>
+					<li>tags</li>
 					<li>comment</li>
 				</ul>
 			</li>
