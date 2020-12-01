@@ -4,7 +4,7 @@
 	<li>Hosting on Heroku</li>
 	<li>New account creation, login, and guest/demo login</li>
 	<li>
-		Stories
+		Stories (2 days)
 		<ul>
 			<li>
 				should have:
@@ -22,6 +22,7 @@
 			<li>
 				While posting, should be able to:
 				<ol>
+					<li>#this is create</li>
 					<li>upload image</li>
 					<li>search image from database</li>
 					<li>add video via video link</li>
@@ -34,10 +35,10 @@
 			<li>
 				After post, story should be able to be:
 				<ul>
-					<li>edited</li>
-					<li>deleted</li>
-					<li>read</li>
-					<li>part of the potential feed</li>
+					<li>update: edited</li>
+					<li>delete: deleted</li>
+					<li>read1: render on show page</li>
+					<li>read2: part of the potential feed</li>
 				</ul>
 			</li>
 			<li>
@@ -52,7 +53,7 @@
 		</ul>
 	</li>
 	<li>
-		Commenting on stories
+		Commenting on stories (.5 day... hopefully)
 		<ul>
 			<li>
 				Should have:
@@ -67,7 +68,7 @@
 		</ul>
 	</li>
 	<li>
-		Follows and feed
+		Follows and feed (1day)
 		<ul>
 			<li>
 				Relationship between author and followers:
@@ -114,7 +115,7 @@
 		</ul>
 	</li>
 	<li>
-		Likes should:
+		Likes should: (.5 day again, hopefully)
 		<ul>
 			<li>belongs to one story, each story should have many likes</li>
 			<li>has one liker</li>
