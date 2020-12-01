@@ -122,6 +122,7 @@
 		</ul>
 	</li>
 	<li>Production README</li>
+	<li>Bonus: Drafts</li>
 	<li>Bonus: Topics/categories</li>
 	<li>Bonus: Bookmarks</li>
 </ol>
