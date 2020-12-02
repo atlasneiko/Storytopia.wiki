@@ -1,4 +1,5 @@
-const protoState = {
+``` Javascript 
+{
   entities: {
     currUser:{
       1:{
@@ -44,3 +45,4 @@ const protoState = {
     ]
   }
 }
+```
