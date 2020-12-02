@@ -22,7 +22,7 @@
 			</li>
 			<li>
 				While posting, should be able to:
-				<ol>
+				<ul>
 					<li>#this is create</li>
 					<li>upload image</li>
 					<li>search image from database</li>
@@ -31,7 +31,7 @@
 					<li>add separator line</li>
 					<li>auto save as draft</li>
 					<li>publish</li>
-				</ol>
+				</ul>
 			</li>
 			<li>
 				After post, story should be able to be:
