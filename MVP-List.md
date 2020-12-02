@@ -117,7 +117,7 @@
 		</ul>
 	</li>
 	<li>
-		Likes should: (.5 day again, hopefully)
+		Claps should: (.5 day again, hopefully)
 		<ul>
 			<li>belongs to one story, each story should have many likes</li>
 			<li>has one liker</li>
