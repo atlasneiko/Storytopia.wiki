@@ -1,1 +1,20 @@
-frontend placeholder
+# Frontend Routes
+  - `/` 
+    - Homepage
+  - `/signup`
+    - sessionForm
+  - `/login`
+    - sessionForm
+  - `/feed`
+    - StoryIndex
+      - StoryIndexItem 
+  - `/users/:userId`
+    - Profile
+    - StoryIndex
+      - StoryIndexItem
+  - `/stories/new`
+    - StoryForm
+  - `/stories/:storyId`
+    - StoryShow
+  - `/stories/:storyId/edit`
+    - StoryForm
