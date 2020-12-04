@@ -1,20 +1,22 @@
 # Frontend Routes
   - `/` 
-    - Homepage
+    - `Homepage`
   - `/signup`
-    - sessionForm
+    - `sessionForm`
   - `/login`
-    - sessionForm
+    - `sessionForm`
   - `/feed`
-    - StoryIndex
-      - StoryIndexItem 
+    - `StoryIndex`
+      - `StoryIndexItem` 
   - `/users/:userId`
-    - Profile
-    - StoryIndex
-      - StoryIndexItem
+    - `Profile`
+    - `StoryIndex`
+      - `StoryIndexItem`
   - `/stories/new`
-    - StoryForm
+    - `StoryForm`
   - `/stories/:storyId`
-    - StoryShow
+    - `StoryShow`
+      - `commentIndex`
+        - `comentIndexItem`
   - `/stories/:storyId/edit`
-    - StoryForm
+    - `StoryForm`
