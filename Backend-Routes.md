@@ -35,7 +35,7 @@
 
 - `POST /api/comments` - creates a comment
 - `PATCH /api/comments/:id` - update a comment
-- `GET /api/comments/:story_id` - request all of the comment ids belongs to the story
+- `GET /api/comments/:story_id` - request all of the comments belongs to the story
 - `GET /api/comments/:comment_id` - request more information for the comment
 - `DELETE /api/comments/:id` - delete the comment if the id matches the author id of the story
 
