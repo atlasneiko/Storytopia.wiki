@@ -1,10 +1,6 @@
 ```Javascript
 {
   entities: {
-
-    currUser:{
-      id: 1,
-      },
     users:{
       1:{
         id: 1,
