@@ -28,15 +28,14 @@
 
 ## `claps`
 
-- `POST /api/claps/:clap_id` - initialize the clap if this is the first time the user like this story, incremental until 50
-- `DELETE /api/claps/:clap_id` - decrement the claps and should disable the button at 0
+- `POST /api/claps` -initialize the clap when the user click the story. The clap count will be default to 0
+- `PATCH /api/claps/:clap_id` - update the clap count with +1/-1 based on the data
 
 ## `comments`
 
 - `POST /api/comments` - creates a comment
 - `PATCH /api/comments/:id` - update a comment
-- `GET /api/comments/:story_id` - request all of the comments belongs to the story
-- `GET /api/comments/:comment_id` - request more information for the comment
+- `GET /api/comments` - request all of the comments belongs to the story
 - `DELETE /api/comments/:id` - delete the comment if the id matches the author id of the story
 
 ## `followings`
