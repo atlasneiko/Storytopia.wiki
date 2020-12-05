@@ -1,8 +1,8 @@
-# Storytopia
+# Postgres Database Schema
 
-## user
+## `users`
 
-| column_name       | data type | details                            |
+| column name       | data type | details                            |
 | :---------------- | :-------: | :--------------------------------- |
 | `id`              |  integer  | null: false, primary key           |
 | `username`        |  string   | null: false, unique: true, indexed |
@@ -15,9 +15,9 @@
 - index on username, `unique: true`
 - index on session_token, `unique: true`
 
-## story
+## `stories`
 
-| column_name  | data type | details                           |
+| column name  | data type | details                           |
 | :----------- | :-------: | :-------------------------------- |
 | `id`         |  integer  | null: false, primary key          |
 | `user_id`    |  integer  | null: false, indexed, foreign key |
@@ -30,13 +30,13 @@
 - `user_id` references to `users`(author)
 - index on `user_id`
 
-## Claps
+## `claps`
 
-| column_name  | data type | details                           |
+| column name  | data type | details                           |
 | :----------- | :-------: | :-------------------------------- |
-| `id`         |  integer  | null: false, primar_key           |
-| `user_id`    |  integer  | null: false, indexed, foreign_key |
-| `article_id` |  integer  | null: false, indexed, foreign_key |
+| `id`         |  integer  | null: false, primary key          |
+| `user_id`    |  integer  | null: false, indexed, foreign key |
+| `article_id` |  integer  | null: false, indexed, foreign key |
 | `clap_count` |  integer  | null: false, default: 1           |
 | `created_at` | datetime  | null: false                       |
 | `updated_at` | datetime  | null: false                       |
@@ -45,13 +45,13 @@
 - `story_id` references to story or comment
 - `index` on [`user_id`, `article_id`], `unique: true`
 
-## comments
+## `comments`
 
-| column_name  | data type | details                           |
+| column name  | data type | details                           |
 | :----------- | :-------: | :-------------------------------- |
-| `id`         |  integer  | null: false, primar_key           |
-| `user_id`    |  integer  | null: false, indexed, foreign_key |
-| `story_id`   |  integer  | null: false, indexed, foreign_key |
+| `id`         |  integer  | null: false, primary key          |
+| `user_id`    |  integer  | null: false, indexed, foreign key |
+| `story_id`   |  integer  | null: false, indexed, foreign key |
 | `body`       |   text    | null: false,                      |
 | `created_at` | datetime  | null: false                       |
 | `updated_at` | datetime  | null: false                       |
@@ -60,13 +60,13 @@
 - `user_id` references to `users`
 - `story_id` references to `stories`
 
-## followings
+## `followings`
 
-| column_name   | data type | details                          |
+| column name   | data type | details                          |
 | :------------ | :-------: | :------------------------------- |
-| `id`          |  integer  | null: false, primar_key          |
-| `follower_id` |  integer  | null:false, indexed, foreign_key |
-| `followee_id` |  integer  | null:false, indexed, foreign_key |
+| `id`          |  integer  | null: false, primary key         |
+| `follower_id` |  integer  | null:false, indexed, foreign key |
+| `followee_id` |  integer  | null:false, indexed, foreign key |
 | `created_at`  | datetime  | null: false                      |
 | `updated_at`  | datetime  | null: false                      |
 
