@@ -16,7 +16,7 @@
     - `StoryForm`
   - `/stories/:storyId`
     - `StoryShow`
-      - `commentIndex`
-        - `comentIndexItem`
+      - `CommentIndex`
+        - `ComentIndexItem`
   - `/stories/:storyId/edit`
     - `StoryForm`
