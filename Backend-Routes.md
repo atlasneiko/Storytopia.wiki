@@ -35,10 +35,9 @@
 
 - `POST /api/comments` - creates a comment
 - `PATCH /api/comments/:id` - update a comment
-- `GET /api/comments` - request all of the comments belongs to the story
 - `DELETE /api/comments/:id` - delete the comment if the id matches the author id of the story
 
 ## `followings`
 
 - `POST /api/followings` - follow an user
-- `DELETE /api/followings/:following_id` - unfollow an user
+- `DELETE /api/followings/:id` - unfollow an user
