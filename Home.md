@@ -7,4 +7,4 @@ Please go to [Storytopia](https://github.com/atlasneiko/Storytopia) for live web
 * [Schema](https://github.com/atlasneiko/Storytopia/wiki/Schema)
 * [State shape sample](https://github.com/atlasneiko/Storytopia/wiki/State-Shape-Sample)
 * [Backend Routes](https://github.com/atlasneiko/Storytopia/wiki/Backend-Routes)
-* [Frontend Placeholder](https://github.com/atlasneiko/Storytopia/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/atlasneiko/Storytopia/wiki/Frontend-Routes)
